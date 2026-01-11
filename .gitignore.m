@@ -1,0 +1,18 @@
+# Node modules
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Env files
+.env
+frontend/.env
+backend/.env
+
+# Logs
+*.log
+
+# Vite build folder
+frontend/dist/
+
+# Cache folders
+backend/cache/
